@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title = "Account using Wire Property ">
+        <div class = "slds-var-m-around_medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered" aria-labelledby="element-with-table-label other-element-with-table-label">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Rating</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template lwc:if={accList.data}>
+                        <template for:each={accList.data} for:item="acc">
+                            <tr key = {acc.Id}>
+                                <td>{acc.Name}</td>
+                                <td>{acc.Rating}</td>
+                                <td>{acc.Type}</td>
+                            </tr>
+                        </template>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

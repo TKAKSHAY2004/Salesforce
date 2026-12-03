@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title = "Contact using Wire Function">
+        <div class = "slds-var-m-around_medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered" aria-labelledby="element-with-table-label other-element-with-table-label">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Birth Date</th>
+                        <th>Age</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template lwc:if={conList}>
+                        <template for:each={conList} for:item="con">
+                            <tr key = {con.Id}>
+                                <td>{con.Name}</td>
+                                <td>{con.Email}</td>
+                                <td>{con.Birthdate}</td>
+                                <td>{con.Age}</td>
+                            </tr>
+                        </template>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

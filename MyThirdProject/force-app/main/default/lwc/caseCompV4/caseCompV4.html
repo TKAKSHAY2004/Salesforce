@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Case in Lightning Datatable">
+        <lightning-button
+            label="Update to Low"
+            variant = "success"
+            onclick={handleUpdate}>
+        </lightning-button>
+        <div class="slds-var-m-around_medium">
+            <lightning-datatable
+                key-field="Id"
+                data={caseList}
+                columns={columns}
+                onrowselection={handleRowSelection}
+                max-row-selection="1">
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,45 @@
+<template>
+    <lightning-card title = "Case using Imperative Class">
+        <lightning-button
+            label = "High Priority"
+            variant="success"
+            onclick={handleHigh}>
+        </lightning-button>
+        <lightning-button
+            label = "Medium Priority"
+            variant="neutral"
+            onclick={handleMedium}>
+        </lightning-button>
+        <lightning-button
+            label = "Low Priority"
+            variant="destructive"
+            onclick={handleLow}>
+        </lightning-button>
+
+        <template lwc:if={caseList}>
+            <div class = "slds-var-m-around_medium">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered" aria-labelledby="element-with-table-label other-element-with-table-label">
+                    <thead>
+                        <tr>
+                            <th>CaseNumber</th>
+                            <th>Subject</th>
+                            <th>Type</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            
+                        </tr>
+                    </thead>
+                    <template for:each={caseList} for:item="cas">
+                        <tr key={cas.Id}>
+                            <td>{cas.CaseNumber}</td>
+                            <td>{cas.Subject}</td>
+                            <td>{cas.Type}</td>
+                            <td>{cas.Priority}</td>
+                            <td>{cas.Status}</td>
+                        </tr>
+                    </template>
+                </table>
+            </div>
+        </template>
+    </lightning-card>
+</template>
