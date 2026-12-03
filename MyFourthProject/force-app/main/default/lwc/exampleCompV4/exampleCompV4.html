@@ -1,0 +1,38 @@
+<!-- <template>
+    <lightning-card title="Lightning Datatable of Opportunity">
+        <lightning-button   
+            label = "Update Stage Closed Won"
+            variant="success"
+            onclick = {handleStageName}>
+        </lightning-button>
+        <div class="slds-var-m-around_medium">
+            <lightning-datatable
+                key-field="Id"
+                data = {oppList}
+                columns={columns}
+                onrowselection={handleRowSelection}
+                max-row-selection="1">
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template> -->
+
+<template>
+    <lightning-card title = "Lightning Datatable of Opportunity">
+        <lightning-button 
+            label = "Update Stage Closed Won"
+            variant="Success"
+            onclick={handleStageName}>
+        </lightning-button>
+
+        <div class = "slds-var-m-around_medium">
+            <lightning-datatable
+                key-field= "Id"
+                data = {oppList}
+                columns= {columns}
+                onrowselection={handleRowSelection}
+                max-row-selection="1">
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

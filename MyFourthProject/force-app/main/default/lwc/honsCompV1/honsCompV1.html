@@ -1,0 +1,35 @@
+<template>
+    <lightning-card title = "Policy Detail">
+        <lightning-button
+            label = "Show Policy Details"
+            variant="neutral"
+            onclick={handlePolicy}>
+        </lightning-button>
+        <div class = "slds-var-m-around_medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered" aria-labelledby="element-with-table-label other-element-with-table-label">
+                <thead>
+                    <tr>
+                        <th>Policy Id</th>
+                        <th>Policy Name</th>
+                        <th>Policy Benefits</th>
+                        <th>Duration in Years</th>
+                        <th>Cover Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template lwc:if={poList}>
+                        <template for:each={poList} for:item="po">
+                            <tr key = {po.Id}>
+                                <td>{po.Policy_ID__c}</td>
+                                <td>{po.Policy_Name__c}</td>
+                                <td>{po.Policies_Benefits__c}</td>
+                                <td>{po.Policy_Duration__c}</td>
+                                <td>{po.Cover_Amount__c}</td>
+                            </tr>
+                        </template>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>
